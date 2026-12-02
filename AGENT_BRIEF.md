@@ -41,6 +41,27 @@ Web (the site in the phone's browser)
   crashes twice, or after 4 different attempts on the same blocked step.
 - Write everything under `results/<persona>/`. Nothing else.
 
+## The app: Tupange
+Tupange is a Kenyan app for planning group hangouts (birthdays, trips, nights out)
+and splitting bills. Main features:
+- **Hangouts**: create one (details, budget by category, how it is split, review),
+  invite guests, everyone chips in to a shared pot, the host pays from the pot.
+- **SplitPay**: split one bill (a Till, Paybill, Pochi or phone number) between
+  people, each pays their share.
+- **Activity** and **Profile** tabs.
+Money is in Kenyan shillings (Ksh). Phone numbers are Kenyan (+254).
+
+Sign in with this TEST account (a test server, no real money, no real texts):
+- Phone: `0700000111` (if the field already shows +254, type `700000111`)
+- Code: `246810`
+Do not use "Continue with Google". Do not sign up with any other number: no SMS
+can reach you.
+
+PAYMENTS: never complete a payment. You may open a pay screen to check its layout,
+but when it asks for an M-Pesa number or to confirm a payment, go back. Never type a
+real-looking phone number into a payment field. A payment you start is a mistake,
+not a test.
+
 ## What to check (adapt to your app)
 1. First launch and onboarding until the main screen.
 2. The persona's goal (personas.json, `goal`).
